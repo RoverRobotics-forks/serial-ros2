@@ -343,6 +343,11 @@ Serial::SerialImpl::reconfigurePort ()
     ::cfsetospeed(&options, baud);
 #endif
   }
+  else
+  {
+    ::cfsetispeed(&options, B38400);
+    ::cfsetospeed(&options, B38400);
+  }
 
   // setup char len
   options.c_cflag &= (tcflag_t) ~CSIZE;
