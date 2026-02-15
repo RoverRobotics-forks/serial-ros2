@@ -12,7 +12,7 @@ Serial is a class that provides the basic interface common to serial libraries (
 
 Website: http://wjwwood.github.com/serial/
 
-API Documentation: http://wjwwood.github.com/serial/doc/1.1.0/index.html
+API Documentation: http://wjwwood.io/serial/doc/1.1.0/index.html
 
 ### Dependencies
 
